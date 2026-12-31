@@ -2,7 +2,7 @@
   "effortLevel": "xhigh",
   "disableBundledSkills": true,
   "permissions": {
-    "defaultMode": "bypassPermissions",
+    "defaultMode": "acceptEdits",
     "allow": [
       "Bash(bun:*)",
       "Bash(bunx:*)",

@@ -11,7 +11,7 @@ if [ -z "$FILE_PATH" ]; then
 fi
 
 if [[ "$FILE_PATH" =~ \.(ts|tsx|js|jsx|mjs|cjs|mts|cts|json|jsonc|md|mdx|css|scss|yaml|yml|html)$ ]]; then
-  bunx oxfmt -c "$CLAUDE_PROJECT_DIR/.oxfmtrc.json" "$FILE_PATH" 2>/dev/null
+  bunx oxfmt@0.85.0 -c "$CLAUDE_PROJECT_DIR/.oxfmtrc.json" "$FILE_PATH" 2>/dev/null
 fi
 
 if [[ "$FILE_PATH" =~ \.py$ ]]; then
