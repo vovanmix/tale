@@ -76,7 +76,8 @@
     "prepare": "bun -e \"process.exit(process.env.HUSKY === '0' ? 0 : 1)\" || bunx husky",
     "test:performance": "bun test scripts/performance/*.test.ts && bun scripts/performance/run.ts",
     "web:animations": "bun services/web/scripts/capture-product-motion.ts",
-    "web:animations:verify": "bun services/web/scripts/verify-product-motion.ts"
+    "web:animations:verify": "bun services/web/scripts/verify-product-motion.ts",
+    "audit:mcp": "npx --yes agent-config-guard@0.1.2 scan .mcp.json --fail-on warning"
   },
   "dependencies": {
     "@hookform/resolvers": "5.2.2",

@@ -3,7 +3,7 @@
     "playwright": {
       "command": "npx",
       "args": [
-        "@playwright/mcp@latest",
+        "@playwright/mcp@0.0.88",
         "--browser=chrome",
         "--headless",
         "--isolated",
@@ -16,7 +16,13 @@
     },
     "convex": {
       "command": "bunx",
-      "args": ["convex", "mcp", "start", "--project-dir", "services/platform"]
+      "args": [
+        "convex@1.52.0",
+        "mcp",
+        "start",
+        "--project-dir",
+        "services/platform"
+      ]
     }
   }
 }
